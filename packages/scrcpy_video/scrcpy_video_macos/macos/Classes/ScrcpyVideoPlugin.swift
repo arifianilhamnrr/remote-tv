@@ -165,7 +165,7 @@ private final class MacDecoderSession: NSObject, FlutterTexture {
       guard s1 == noErr, let created = bb else { return s1 }
       let s2 = CMBlockBufferReplaceDataBytes(
         with: base,
-        destinationBuffer: created,
+        blockBuffer: created,
         offsetIntoDestination: 0,
         dataLength: count
       )
