@@ -1,0 +1,22 @@
+name: scrcpy_video_macos
+description: macOS VideoToolbox + FlutterTexture implementation of scrcpy_video.
+version: 0.1.0
+publish_to: none
+
+environment:
+  sdk: ^3.10.0
+  flutter: ">=3.24.0"
+
+resolution: workspace
+
+flutter:
+  plugin:
+    implements: scrcpy_video
+    platforms:
+      macos:
+        pluginClass: ScrcpyVideoPlugin
+
+dependencies:
+  flutter:
+    sdk: flutter
+  scrcpy_video_platform_interface: any

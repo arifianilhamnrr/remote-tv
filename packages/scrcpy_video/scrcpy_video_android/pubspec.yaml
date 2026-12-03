@@ -1,0 +1,23 @@
+name: scrcpy_video_android
+description: Android MediaCodec + SurfaceProducer implementation of scrcpy_video.
+version: 0.1.0
+publish_to: none
+
+environment:
+  sdk: ^3.10.0
+  flutter: ">=3.24.0"
+
+resolution: workspace
+
+flutter:
+  plugin:
+    implements: scrcpy_video
+    platforms:
+      android:
+        package: dev.remotetv.scrcpy_video
+        pluginClass: ScrcpyVideoPlugin
+
+dependencies:
+  flutter:
+    sdk: flutter
+  scrcpy_video_platform_interface: any

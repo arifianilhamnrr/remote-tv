@@ -1,0 +1,16 @@
+name: adb_dart
+description: Pure Dart ADB over Wi-Fi client (transport, RSA auth, shell, sync, raw streams).
+version: 0.1.0
+publish_to: none
+
+environment:
+  sdk: ^3.10.0
+
+resolution: workspace
+
+dependencies:
+  meta: ^1.15.0
+  pointycastle: ^4.0.0
+
+dev_dependencies:
+  test: ^1.25.0

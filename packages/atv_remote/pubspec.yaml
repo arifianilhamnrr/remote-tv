@@ -1,0 +1,17 @@
+name: atv_remote
+description: Pure Dart Android TV Remote Protocol v2 client (TLS cert pairing + remote control + IME + app launch).
+version: 0.1.0
+publish_to: none
+
+environment:
+  sdk: ^3.10.0
+
+resolution: workspace
+
+dependencies:
+  crypto: ^3.0.6
+  meta: ^1.15.0
+  pointycastle: ^4.0.0
+
+dev_dependencies:
+  test: ^1.25.0

@@ -1,0 +1,31 @@
+name: scrcpy_video
+description: Federated Flutter plugin that decodes scrcpy H.264/H.265/AV1 streams to a Flutter Texture.
+version: 0.1.0
+publish_to: none
+
+environment:
+  sdk: ^3.10.0
+  flutter: ">=3.24.0"
+
+resolution: workspace
+
+flutter:
+  plugin:
+    platforms:
+      android:
+        default_package: scrcpy_video_android
+      ios:
+        default_package: scrcpy_video_ios
+      linux:
+        default_package: scrcpy_video_linux
+      macos:
+        default_package: scrcpy_video_macos
+
+dependencies:
+  flutter:
+    sdk: flutter
+  scrcpy_video_android: any
+  scrcpy_video_ios: any
+  scrcpy_video_linux: any
+  scrcpy_video_macos: any
+  scrcpy_video_platform_interface: any

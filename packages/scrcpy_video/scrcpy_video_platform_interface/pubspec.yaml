@@ -1,0 +1,15 @@
+name: scrcpy_video_platform_interface
+description: Common platform interface for the scrcpy_video federated plugin.
+version: 0.1.0
+publish_to: none
+
+environment:
+  sdk: ^3.10.0
+  flutter: ">=3.24.0"
+
+resolution: workspace
+
+dependencies:
+  flutter:
+    sdk: flutter
+  plugin_platform_interface: ^2.1.8

@@ -1,0 +1,16 @@
+name: scrcpy_client
+description: Pure Dart scrcpy 5.0.1 client (server launcher over ADB, video stream parser, control messages).
+version: 0.1.0
+publish_to: none
+
+environment:
+  sdk: ^3.10.0
+
+resolution: workspace
+
+dependencies:
+  adb_dart: any
+  meta: ^1.15.0
+
+dev_dependencies:
+  test: ^1.25.0

@@ -1,0 +1,52 @@
+name: remote_tv
+description: Remote Android TV over Wi-Fi (Android TV Remote v2 + ADB + scrcpy) with Liquid Glass UI.
+publish_to: none
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.10.0
+  flutter: ">=3.24.0"
+
+resolution: workspace
+
+dependencies:
+  adb_dart: any
+  atv_remote: any
+  bonsoir: ^6.0.1
+  file_picker: ^10.1.2
+  flutter:
+    sdk: flutter
+  flutter_riverpod: ^2.6.1
+  flutter_secure_storage: ^9.2.4
+  liquid_glass: any
+  lucide_icons_flutter: ^3.1.11
+  path_provider: ^2.1.5
+  scrcpy_client: any
+  scrcpy_video: any
+  sensors_plus: ^6.1.1
+  shared_preferences: ^2.3.5
+
+dev_dependencies:
+  flutter_lints: ^5.0.0
+  flutter_test:
+    sdk: flutter
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/scrcpy/scrcpy-server-v5.0.1.jar
+  fonts:
+    - family: Geist
+      fonts:
+        - asset: assets/fonts/Geist-Regular.ttf
+          weight: 400
+        - asset: assets/fonts/Geist-Medium.ttf
+          weight: 500
+        - asset: assets/fonts/Geist-SemiBold.ttf
+          weight: 600
+    - family: GeistMono
+      fonts:
+        - asset: assets/fonts/GeistMono-Regular.ttf
+          weight: 400
+        - asset: assets/fonts/GeistMono-Medium.ttf
+          weight: 500

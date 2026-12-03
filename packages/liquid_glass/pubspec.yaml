@@ -1,0 +1,20 @@
+name: liquid_glass
+description: Liquid Glass design system (optical lens fragment shader, adaptive luminance, frosted/opaque tiers, and UI widgets).
+version: 0.1.0
+publish_to: none
+
+environment:
+  sdk: ^3.10.0
+  flutter: ">=3.24.0"
+
+resolution: workspace
+
+flutter:
+  shaders:
+    - shaders/liquid_lens.frag
+    - shaders/vibrancy.frag
+
+dependencies:
+  flutter:
+    sdk: flutter
+  lucide_icons_flutter: ^3.1.11

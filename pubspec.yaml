@@ -1,0 +1,18 @@
+name: remote_tv_workspace
+publish_to: none
+
+environment:
+  sdk: ^3.10.0
+
+workspace:
+  - app
+  - packages/adb_dart
+  - packages/atv_remote
+  - packages/scrcpy_client
+  - packages/scrcpy_video/scrcpy_video
+  - packages/scrcpy_video/scrcpy_video_platform_interface
+  - packages/scrcpy_video/scrcpy_video_android
+  - packages/scrcpy_video/scrcpy_video_ios
+  - packages/scrcpy_video/scrcpy_video_linux
+  - packages/scrcpy_video/scrcpy_video_macos
+  - packages/liquid_glass
