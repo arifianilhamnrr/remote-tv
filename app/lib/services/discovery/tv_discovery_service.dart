@@ -72,7 +72,7 @@ final class TvDiscoveryService {
           unawaited(event.service.resolve(discovery.serviceResolver));
         } else if (event is BonsoirDiscoveryServiceResolvedEvent) {
           final service = event.service;
-          final host = service.host;
+          final host = _pickBestHost(service);
           if (host == null || host.isEmpty) return;
           final builder = _found.putIfAbsent(
             host,
@@ -195,6 +195,20 @@ final class TvDiscoveryService {
     try {
       await _multicastChannel.invokeMethod<void>('release');
     } catch (_) {}
+  }
+
+  static String? _pickBestHost(BonsoirService service) {
+    for (final addr in service.hostAddresses) {
+      if (addr.isEmpty) continue;
+      final parsed = InternetAddress.tryParse(addr);
+      if (parsed?.type == InternetAddressType.IPv4) return addr;
+    }
+    for (final addr in service.hostAddresses) {
+      if (addr.isNotEmpty) return addr;
+    }
+    final hostname = service.hostname;
+    if (hostname != null && hostname.isNotEmpty) return hostname;
+    return null;
   }
 
   void _emit() {
